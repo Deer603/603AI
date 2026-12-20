@@ -1,134 +1,83 @@
 <p align="center">
-  <img src="jadx-project/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="112" alt="603AI应用图标">
+  <a href="https://open.urdeer.top/603AI"><img src="jadx-project/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="112" alt="603AI应用图标"></a>
 </p>
 
 <h1 align="center">603AI</h1>
 
-<p align="center">四个角色，一间603寝室：把聊天、语录与日常灵感装进口袋。</p>
+<p align="center">把603寝室装进口袋，和四位室友离线聊天，收藏喜欢的语录。</p>
 
 <p align="center">
-  <a href="apktool-project/apktool.yml"><img src="https://img.shields.io/badge/version-1.0.0-E7B73C?style=flat-square" alt="版本1.0.0"></a>
-  <a href="#运行要求"><img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square" alt="Android8.0及以上"></a>
-  <a href="#工程结构"><img src="https://img.shields.io/badge/source-Apktool%20%2F%20JADX-555555?style=flat-square" alt="Apktool与JADX恢复工程"></a>
+  <a href="https://github.com/Deer603/603AI/releases/tag/V1.0.0"><img src="https://img.shields.io/badge/release-V1.0.0-E7B73C?style=flat-square" alt="正式版V1.0.0"></a>
+  <a href="#运行要求"><img src="https://img.shields.io/badge/Android-8.0%2B-388453?style=flat-square" alt="Android8.0及以上"></a>
+  <a href="https://github.com/Deer603/603AI/releases/download/V1.0.0/603AI-1.0.0.apk"><img src="https://img.shields.io/badge/download-APK-388453?style=flat-square" alt="下载603AI安卓安装包"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="MIT许可证"></a>
+  <a href="#工程结构"><img src="https://img.shields.io/badge/source-Apktool%2FJADX-555555?style=flat-square" alt="Apktool与JADX恢复工程"></a>
+  <a href="https://github.com/Deer603/603AI/stargazers"><img src="https://img.shields.io/github/stars/Deer603/603AI?style=flat-square&amp;color=545454" alt="GitHub星标数"></a>
 </p>
 
 <p align="center">
-  <a href="#主要功能">主要功能</a> ·
+  <a href="https://open.urdeer.top/603AI">项目介绍</a> ·
+  <a href="https://ai.urdeer.top/chat">网页聊天</a> ·
+  <a href="https://ai.urdeer.top/app/">客户端下载</a> ·
   <a href="#快速入门">快速入门</a> ·
+  <a href="#主要功能">主要功能</a> ·
   <a href="#工程结构">工程结构</a> ·
   <a href="#修改语料与界面">修改语料与界面</a>
 </p>
-
-603AI是一款Android角色聊天与语录应用。你可以选择困困、朴AI、龟龟或探戈，围绕生活、学习、技术和兴趣聊天，也可以浏览语录、收集喜欢的句子，进入3D寝室与角色互动。
-
-回复由本地JSON语料、关键词匹配与角色话术组成，无需配置云端模型或API密钥。聊天中的检索、工具调用和思考步骤用于呈现回复过程；其中“联网比对”等文案属于展示效果。
-
-此仓库整理的是APK源码恢复工程：`apktool-project`用于修改资源、Smali与重打包，`jadx-project`用于阅读反编译后的Java业务代码。
-
-## 主要功能
-
-- 四角色对话：切换角色，使用各自的语料、头像、问候与回复风格。
-- 随机灵感：从角色语录库抽取内容，给日常聊天提供新话题。
-- 语录库：搜索关键词、按主题筛选，并继续围绕一句语录提问。
-- 收藏与分享：收藏喜欢的内容，复制句子，通过系统分享语录或当前对话。
-- 603寝室：在本地3D场景中浏览寝室，点击角色进入对应对话。
-- 今日一句与使用概览：查看每日语录、提问次数、随机灵感次数、连续使用天数与关注主题。
-- 本地保存：无需账号，在设备上保存对话、收藏、所选角色和使用统计，也可清除全部数据。
-
-| 角色 | 主要话题与风格 |
-| --- | --- |
-| 汇元AI（困困） | 认知、成长、创业、财富与生活思考，语气温和 |
-| 朴AI | 电脑、Linux、音乐与日常兴趣，表达直接 |
-| 龟龟AI | 养龟、RoboMaster、嵌入式、土家文化与日常交流 |
-| Tango AI（探戈） | Linux、编程、游戏、美食与轻松闲聊 |
 
 ## 快速入门
 
 ### 运行要求
 
-- 手机：Android8.0及以上，即API26及以上。
-- 应用包名：`com.luchime.huiyuan`。
-- 重打包：Java运行环境与Apktool，建议使用与工程对应的Apktool3.0.3。
-- 签名和安装：Android SDK Build-Tools中的`zipalign`、`apksigner`，以及Platform-Tools中的`adb`。
+Android版支持Android8.0（API26）及以上系统。聊天、语录和3D寝室都能离线使用，无需注册账号或配置API密钥。
 
-将这些工具加入`PATH`，下面的命令均在仓库根目录执行。
+1. 在Android手机上[下载603AI-1.0.0.apk](https://github.com/Deer603/603AI/releases/download/V1.0.0/603AI-1.0.0.apk)并安装。版本说明见[V1.0.0发行页](https://github.com/Deer603/603AI/releases/tag/V1.0.0)。
+2. 打开603AI，选择困困、朴AI、龟龟或探戈。可以直接提问，也可以点一条推荐话题。
+3. 在「语录」中搜索感兴趣的主题，收藏一句喜欢的话，或围绕它继续聊。想换位室友，就去「寝室」里点一下他的角色。
 
-### 1.重打包
+在电脑或其他手机上可以直接[打开网页聊天](https://ai.urdeer.top/chat)。想把角色接入自己的应用，可查看[603AI的API接入指南](https://ai.urdeer.top/)。
 
-```sh
-mkdir -p dist
-apktool b apktool-project -o dist/603AI-1.0.0-unsigned.apk
-```
+## 主要功能
 
-生成的APK需要对齐并签名后安装。
+| 室友 | 可以聊什么 | 试着问一句 |
+| --- | --- | --- |
+| 汇元AI（困困） | 成长、学习、创业与日常安排 | 想学的东西太多，今天先做哪件事？ |
+| 朴AI | 电脑、Linux、音乐 | 旧电脑装Linux可以拿来做什么？ |
+| 龟龟AI | 养龟、RoboMaster、嵌入式开发 | 第一次养龟要准备什么？ |
+| Tango AI（探戈） | 编程、游戏、美食与生活 | 学编程可以从哪个小项目开始？ |
 
-### 2.对齐与签名
+- 切换室友时，头像、问候语和回复风格一起变化。没想好聊什么，可以用「随机灵感」抽一句语录。
+- 在3D寝室中移动视角，点选室友进入对话。对话和语录可以复制，也可以通过系统分享给朋友。
+- 在「我的」查看每日语录、提问次数和常聊主题。聊天记录、收藏、角色选择及统计都留在当前设备，可以在应用内清除。
 
-准备自己的签名文件，并把下面的路径和别名替换为实际值。密码由`apksigner`交互询问。
-
-```sh
-zipalign -P 16 -f 4 \
-  dist/603AI-1.0.0-unsigned.apk \
-  dist/603AI-1.0.0-aligned.apk
-
-apksigner sign \
-  --ks signing/your-release.keystore \
-  --ks-key-alias your-key-alias \
-  --out dist/603AI-1.0.0.apk \
-  dist/603AI-1.0.0-aligned.apk
-```
-
-签名文件由使用者自行提供，保存在仓库外或已忽略的目录。覆盖安装已有应用时，需要沿用原签名；更换签名需要先卸载旧应用，会清除设备上的应用数据。
-
-### 3.安装与使用
-
-连接开启USB调试的Android设备，执行：
-
-```sh
-adb install -r dist/603AI-1.0.0.apk
-```
-
-打开“603AI”，选择一个角色，输入问题或点击推荐话题。通过底部导航进入“寝室”“语录”“收藏”和“我的”，体验角色互动、语录筛选与数据分享。
+Android版从本地JSON语料匹配关键词，再用对应角色的话术组织回复。界面里的“联网比对”等步骤是演示效果，回答不依赖实时搜索或云端推理。
 
 ## 工程结构
 
-```text
-603AI/
-├── apktool-project/              # 资源、Smali与重打包工程
-│   ├── AndroidManifest.xml      # 应用标识与权限声明
-│   ├── apktool.yml              # 应用版本、SDK与Apktool工程配置
-│   ├── assets/                  # 角色语料与603寝室资源
-│   ├── res/                     # 图标、主题与其他Android资源
-│   ├── lib/                     # 原生库
-│   └── smali…/                  # 各DEX对应的Smali代码
-├── jadx-project/                 # 结构化Java阅读工程
-│   └── app/src/main/
-│       ├── java/com/luchime/huiyuan/
-│       ├── assets/
-│       ├── res/
-│       └── AndroidManifest.xml
-├── source-alternatives/
-│   └── simple-business/         # 备选业务反编译代码
-├── .gitignore
-└── README.md
-```
+本仓库整理了从Android安装包恢复的两套工程。应用包名为`com.luchime.huiyuan`。
 
-JADX工程保留Android项目目录和Gradle配置，依赖声明仍为`TODO`，没有Gradle Wrapper。适合在编辑器或AndroidStudio中阅读，若要恢复为常规Java/Kotlin构建工程，需要补全依赖并修复反编译代码。需要生成APK时，使用上面的Apktool路径。
+| 目录 | 用途 |
+| --- | --- |
+| [apktool-project](apktool-project/) | 编辑资源、角色语料和Smali，重新打包APK |
+| [jadx-project](jadx-project/) | 阅读反编译的Java代码和界面逻辑 |
+| [source-alternatives/simple-business](source-alternatives/simple-business/) | 对照另一份业务代码反编译结果 |
+
+[Apktool配置](apktool-project/apktool.yml)记录了应用版本和SDK要求。[JADX工程的Gradle配置](jadx-project/app/build.gradle)保留了Android项目结构，依赖声明仍为TODO，仓库没有Gradle Wrapper。可用Android Studio阅读代码。需要生成APK时，请使用下面的Apktool流程。
 
 ## 修改语料与界面
 
-角色配置位于两套工程各自的`assets`目录：
+修改Android版的语料时，从[apktool-project/assets](apktool-project/assets/)开始。
 
 | 文件 | 内容 |
 | --- | --- |
-| `huiyuan_engine.json` | 困困的主题语录与回复配置 |
-| `piaoai_engine.json` | 朴AI的语料与回复配置 |
-| `guigui_engine.json` | 龟龟的语料与回复配置 |
-| `tango_engine.json` | 探戈的语料与回复配置 |
-| `corpus_blueprints.json` | 主题、关键词与语料扩展模板 |
-| `room603/index.html` | 3D寝室场景及交互 |
+| [huiyuan_engine.json](apktool-project/assets/huiyuan_engine.json) | 困困的主题语录与回复配置 |
+| [piaoai_engine.json](apktool-project/assets/piaoai_engine.json) | 朴AI的语料与回复配置 |
+| [guigui_engine.json](apktool-project/assets/guigui_engine.json) | 龟龟的语料与回复配置 |
+| [tango_engine.json](apktool-project/assets/tango_engine.json) | 探戈的语料与回复配置 |
+| [corpus_blueprints.json](apktool-project/assets/corpus_blueprints.json) | 主题、关键词与语料扩展模板 |
+| [room603/index.html](apktool-project/assets/room603/index.html) | 3D寝室场景及交互 |
 
-基础语录使用以下结构，`cat`为分类，`keys`为匹配关键词，`text`为展示内容：
+一条基础语录用`cat`表示分类，`keys`列出匹配关键词，`text`保存展示内容。
 
 ```json
 {
@@ -138,20 +87,46 @@ JADX工程保留Android项目目录和Gradle配置，依赖声明仍为`TODO`，
 }
 ```
 
-准备重打包时，修改`apktool-project/assets/`和`apktool-project/res/`中的对应文件。若同时维护Java阅读工程，同步更新`jadx-project/app/src/main/`中的同名资源。
+图标与主题资源在[apktool-project/res](apktool-project/res/)。如果还要维护阅读工程，请把对应资源同步到[jadx-project/app/src/main](jadx-project/app/src/main/)。
 
-业务代码入口位于`jadx-project/app/src/main/java/com/luchime/huiyuan/`：
+阅读业务逻辑可从[应用入口MainActivity.java](jadx-project/app/src/main/java/com/luchime/huiyuan/MainActivity.java)开始。同目录下的`HuiyuanEngine.java`负责关键词匹配、角色话术和随机语录，`CorpusExpander.java`与`PersonaCorpusExpander.java`负责扩展语料，`AppRepository.java`负责保存对话与收藏。界面代码在[ui目录](jadx-project/app/src/main/java/com/luchime/huiyuan/ui/)。
 
-- `MainActivity.java`：应用启动入口。
-- `HuiyuanEngine.java`：语料加载、关键词匹配、角色话术与随机语录。
-- `CorpusExpander.java`、`PersonaCorpusExpander.java`：主题语料扩展。
-- `AppRepository.java`：本地对话、收藏、角色选择与统计保存。
-- `ui/`：聊天、寝室、语录、收藏和个人页面。
+Apktool构建的是`apktool-project`中的文件。修改JADX生成的Java代码不会自动改变APK，逻辑改动需要同步到对应的Smali。
 
-修改逻辑并走Apktool重打包时，需要同步修改对应的Smali；仅修改JADX生成的Java文件不会改变重打包后的应用。
+## 重新打包APK
+
+准备Java运行环境、Apktool3.0.3、Android SDK Build-Tools中的`zipalign`和`apksigner`，以及Platform-Tools中的`adb`。把工具加入`PATH`，在仓库根目录执行以下命令。
+
+### 1.打包和对齐
+
+```sh
+mkdir -p dist
+apktool b apktool-project -o dist/603AI-1.0.0-unsigned.apk
+zipalign -P 16 -f 4 dist/603AI-1.0.0-unsigned.apk dist/603AI-1.0.0-aligned.apk
+```
+
+### 2.用自己的密钥签名
+
+将示例中的密钥库路径和别名替换为实际值。请将密钥库保存在仓库外，密码按命令行提示输入。
+
+```sh
+apksigner sign \
+  --ks /path/to/your-release.keystore \
+  --ks-key-alias your-key-alias \
+  --out dist/603AI-1.0.0.apk \
+  dist/603AI-1.0.0-aligned.apk
+```
+
+### 3.安装到设备
+
+连接已开启USB调试的Android设备。覆盖安装需要与原应用使用相同的签名。如果签名不同，请先保留重要记录，卸载旧应用会清除本地数据。
+
+```sh
+adb install -r dist/603AI-1.0.0.apk
+```
 
 ## 源码包与许可
 
-`1.0.0`源码ZIP包含两套工程、备选业务代码、`.gitignore`与本说明。旧APK、日志、构建缓存、签名密钥及历史分析资料均不纳入源码包，原始资料保留在本机。
+[发行页](https://github.com/Deer603/603AI/releases)中的APK可直接安装。要阅读或修改工程，请下载[源码ZIP](https://github.com/Deer603/603AI/archive/refs/heads/main.zip)。
 
-当前仓库没有项目级许可证。应用代码、角色素材与第三方组件的授权需分别确认，不能由本README推定统一授权。
+603AI的原创代码采用[MIT许可证](LICENSE)。第三方组件及另有授权说明的素材沿用各自的许可与版权声明。
